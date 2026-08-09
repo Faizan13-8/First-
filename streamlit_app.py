@@ -4,7 +4,7 @@ import joblib
 import pandas as pd
 import streamlit as st
 
-st.set_page_config(page_title="Car Price Prediction", page_icon="🚗", layout="centered")
+st.set_page_config(page_title="Car Price Prediction", page_icon="🚗ggg", layout="centered")
 
 
 @st.cache_resource
